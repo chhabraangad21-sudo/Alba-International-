@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alba International – Product Catalogue 2025</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="catalogue-shell">
+      <!-- COVER PAGE -->
+      <div class="catalogue-cover" id="catalogueCover">
+        <!-- Left: Logo & copy -->
+        <div class="cover-left">
+          <div class="cover-logo-wrap">
+            <img src="logo.png" alt="Alba International" class="cover-logo" />
+          </div>
+
+          <div class="cover-text-block">
+            <p class="cover-eyebrow">EQUESTRIAN COLLECTION</p>
+            <h1 class="cover-year">2026</h1>
+            <h2 class="cover-title">PRODUCT CATALOGUE</h2>
+            <p class="cover-subcopy">
+              Premium equestrian leather tack, breastplates, and saddle pads
+              crafted for performance and show.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Color stripe & artwork -->
+        <div class="cover-right">
+          <div class="cover-stripe">
+            <span class="cover-stripe-text">TRAIN • COMPETE • WIN</span>
+          </div>
+          <div class="cover-gradient"></div>
+        </div>
+
+        <button class="cover-open-btn" id="openCatalogue">
+          Open Catalogue
+        </button>
+        <div class="page-number page-number-cover">1</div>
+      </div>
+
+      <!-- CONTENTS PAGE (FIRST INNER PAGE) -->
+      <div class="catalogue-page catalogue-contents" id="contentsPage">
+        <div class="contents-inner">
+          <header class="contents-header">
+            <p class="contents-eyebrow">Alba International</p>
+            <h1 class="contents-title">Contents</h1>
+          </header>
+
+          <section class="contents-section">
+            <h2 class="contents-section-title">Breastplates</h2>
+            <ul class="contents-list">
+              <li>
+                <span>Ornate Black Embossed Leather Breastplate</span>
+                <span class="contents-page-ref">04</span>
+              </li>
+              <li>
+                <span>Premium Brown Studded Leather Breastplate</span>
+                <span class="contents-page-ref">05</span>
+              </li>
+              <li>
+                <span>Hand‑Tooled Tan &amp; Black Breastplate</span>
+                <span class="contents-page-ref">06</span>
+              </li>
+              <li>
+                <span>Natural Tan Hand‑Carved Breastplate</span>
+                <span class="contents-page-ref">07</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="contents-section">
+            <h2 class="contents-section-title">Saddle Pads</h2>
+            <ul class="contents-list">
+              <li>
+                <span>Wool Felt Saddle Pad with Leather Border</span>
+                <span class="contents-page-ref">08</span>
+              </li>
+            </ul>
+          </section>
+
+          <footer class="contents-footer">
+            <p>All products feature nickel‑free, non‑allergic hardware.</p>
+            <button class="contents-next-btn" id="toProducts">
+              View Products
+            </button>
+          </footer>
+        </div>
+        <div class="page-number page-number-contents">2</div>
+      </div>
+
+      <!-- PRODUCT PAGE (FIRST PRODUCT SPREAD) -->
+      <div class="catalogue-page catalogue-products" id="productsPage">
+        <div class="products-inner">
+          <header class="products-header">
+            <button class="products-back-btn" id="backToContents">Contents</button>
+            <div class="products-header-text">
+              <p class="products-eyebrow">Breastplates &amp; Saddle Pads</p>
+              <h1 class="products-title">Signature Collection</h1>
+            </div>
+          </header>
+
+          <!-- Row 1 -->
+          <section class="product-row product-row-left">
+            <div class="product-row-image" data-image="Images/Photo 1.jpeg" data-alt="Ornate Black Embossed">
+              <img src="Images/Photo 1.jpeg" alt="Ornate Black Embossed" />
+              <div class="image-overlay">
+                <span class="image-zoom-icon">🔍</span>
+              </div>
+            </div>
+            <div class="product-row-content">
+              <h2 class="product-row-name">
+                Ornate Black Embossed Leather Breastplate with Martingale
+              </h2>
+              <p class="product-row-meta">
+                <span class="product-row-code">AI-EBP-01</span>
+                <span class="product-row-tag">Show / Performance</span>
+              </p>
+              <ul class="product-row-features">
+                <li>Full‑grain black leather with refined embossed detailing.</li>
+                <li>Balanced martingale attachment for free shoulder movement.</li>
+                <li>Nickel‑free, non‑allergic hardware for sensitive horses.</li>
+                <li>Ideal for premium show and performance arenas.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Row 2 -->
+          <section class="product-row product-row-left">
+            <div class="product-row-image" data-image="Images/Photo 2.jpeg" data-alt="Premium Brown Studded">
+              <img src="Images/Photo 2.jpeg" alt="Premium Brown Studded" />
+              <div class="image-overlay">
+                <span class="image-zoom-icon">🔍</span>
+              </div>
+            </div>
+            <div class="product-row-content">
+              <h2 class="product-row-name">
+                Premium Brown Studded Leather Breastplate with Decorative Inlays
+              </h2>
+              <p class="product-row-meta">
+                <span class="product-row-code">AI-EBP-02</span>
+                <span class="product-row-tag">Classic Western</span>
+              </p>
+              <ul class="product-row-features">
+                <li>Rich brown leather with contrast inlay panels.</li>
+                <li>Hand‑placed stud detailing for true Western character.</li>
+                <li>Comfort‑backed contact points to reduce pressure.</li>
+                <li>Pairs perfectly with Western‑inspired saddles &amp; pads.</li>
+              </ul>
+            </div>
+          </section>
+
+          <div class="products-footer">
+            <button class="products-next-btn" id="toProductsPage2">
+              Next Page
+            </button>
+          </div>
+        </div>
+        <div class="page-number page-number-products">3</div>
+      </div>
+
+      <!-- PRODUCT PAGE (SECOND PRODUCT SPREAD) -->
+      <div class="catalogue-page catalogue-products" id="productsPage2">
+        <div class="products-inner">
+          <header class="products-header">
+            <button class="products-back-btn" id="backToProductsPage1">Back</button>
+            <div class="products-header-text">
+              <p class="products-eyebrow">Breastplates &amp; Saddle Pads</p>
+              <h1 class="products-title">Signature Collection</h1>
+            </div>
+          </header>
+
+          <!-- Row 3 -->
+          <section class="product-row product-row-left">
+            <div class="product-row-image" data-image="Images/Photo 3.jpeg" data-alt="Wool Felt Saddle Pad">
+              <img src="Images/Photo 3.jpeg" alt="Wool Felt Saddle Pad" />
+              <div class="image-overlay">
+                <span class="image-zoom-icon">🔍</span>
+              </div>
+            </div>
+            <div class="product-row-content">
+              <h2 class="product-row-name">Wool Felt Saddle Pad with Decorative Leather Border</h2>
+              <p class="product-row-meta">
+                <span class="product-row-code">AI-EBP-03</span>
+                <span class="product-row-tag">Comfort Series</span>
+              </p>
+              <ul class="product-row-features">
+                <li>High‑density wool felt core for excellent shock absorption.</li>
+                <li>Sculpted leather border that frames and protects the saddle edge.</li>
+                <li>Contoured spine to relieve pressure on withers and back.</li>
+                <li>Built for daily schooling and long training sessions.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Row 4 -->
+          <section class="product-row product-row-left">
+            <div class="product-row-image" data-image="Images/Photo 4.jpeg" data-alt="Tan &amp; Black Floral Breastplate">
+              <img src="Images/Photo 4.jpeg" alt="Tan &amp; Black Floral Breastplate" />
+              <div class="image-overlay">
+                <span class="image-zoom-icon">🔍</span>
+              </div>
+            </div>
+            <div class="product-row-content">
+              <h2 class="product-row-name">Hand‑Tooled Tan &amp; Black Leather Breastplate with Martingale</h2>
+              <p class="product-row-meta">
+                <span class="product-row-code">AI-EBP-04</span>
+                <span class="product-row-tag">Artisan Handcrafted</span>
+              </p>
+              <ul class="product-row-features">
+                <li>Dual‑tone tan and black leather with rich floral tooling.</li>
+                <li>Hand‑finished edges for comfort against the horse.</li>
+                <li>Martingale keeps reins aligned without restricting movement.</li>
+                <li>Striking look for high‑profile shows and exhibitions.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Row 5 -->
+          <section class="product-row product-row-left">
+            <div class="product-row-image" data-image="Images/Photo 5.jpeg" data-alt="Natural Tan Hand‑Carved Breastplate">
+              <img src="Images/Photo 5.jpeg" alt="Natural Tan Hand‑Carved Breastplate" />
+              <div class="image-overlay">
+                <span class="image-zoom-icon">🔍</span>
+              </div>
+            </div>
+            <div class="product-row-content">
+              <h2 class="product-row-name">Natural Tan Hand‑Carved Leather Breastplate with Martingale</h2>
+              <p class="product-row-meta">
+                <span class="product-row-code">AI-EBP-05</span>
+                <span class="product-row-tag">Heritage Line</span>
+              </p>
+              <ul class="product-row-features">
+                <li>Light tan, hand‑carved leather that ages to a deep, rich patina.</li>
+                <li>Clean, minimal hardware for a refined, traditional silhouette.</li>
+                <li>Soft, shaped chest pieces for all‑day comfort.</li>
+                <li>Perfect for riders who prefer understated elegance.</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+        <div class="page-number page-number-products">4</div>
+      </div>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="nav-arrow nav-arrow-left" id="navArrowLeft" aria-label="Previous page">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+    <button class="nav-arrow nav-arrow-right" id="navArrowRight" aria-label="Next page">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+
+    <!-- Page Indicator -->
+    <div class="page-indicator" id="pageIndicator">
+      <span class="page-indicator-current">1</span>
+      <span class="page-indicator-separator">/</span>
+      <span class="page-indicator-total">4</span>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
